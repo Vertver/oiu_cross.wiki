@@ -6,7 +6,7 @@ Daw for everyone
 ## Tutorials
 
 Building
- 1. Download pero
+ 1. Download repo
  2. Generate with cmake solution
  3. Build
 
