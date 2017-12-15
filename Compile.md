@@ -1,5 +1,5 @@
 # Compile the oiu
-## Step one
+## Windows Platform
 
 1. Install the newest version of Microsoft Visual Studio (Now it's 15.5) and Qt (5.9.2) or newer.
 2. Clone solution https://github.com/Vertver/oiu_cross.git
