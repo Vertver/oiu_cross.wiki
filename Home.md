@@ -5,12 +5,6 @@ Daw for everyone
 
 ## Tutorials
 
-Building
- 1. Download repo
- 2. Generate with cmake solution
- 3. Build
-
-Content
- * Create new project
- * Audio editing
- * blah blah
+* Get started
+* Compile
+* Content
