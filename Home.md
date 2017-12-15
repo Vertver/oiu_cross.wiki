@@ -6,5 +6,5 @@ Daw for everyone
 ## Tutorials
 
 * Get started
-* Compile
+* [Compile](https://github.com/Vertver/oiu_cross/wiki/Compile)
 * Content
